@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>todo 3 (Machine test)</title>
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-6 mt-5">
+                <div class="card">
+                    <div class="card-body">
+                        <h3 class="text-center"> todo </h3>
+                        <form  class="form" id="form">
+                            <div class="form-group">
+                                <label for="name">add todo</label>
+                                <input type="text" class="form-control" id="formInput" placeholder="enter todo" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-sm btn-block" id="submitButton">add todo</button>
+                            <button type="button" class="btn btn-primary btn-sm btn-block d-none" id="updateButton">update todo</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 mt-5">
+                <div class="card">
+                    <div class="card-body">
+                        <ul class="list-group" id="list">
+                             <!-- <li class="list-group-item d-flex justify-content-between align-items-center">
+                                  <strong>html</strong>
+                                  <div>
+                                    <i class="fa-solid fa-pen-to-square fa-2x text-primary"></i>
+                                    <i class="fa-solid fa-trash fa-2x text-danger"></i> 
+                                 </div>
+                             </li> -->
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./assets/js/app.js"></script>
+</body>
+</html>

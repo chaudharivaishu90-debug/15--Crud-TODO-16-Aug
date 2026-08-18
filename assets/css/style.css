@@ -1,0 +1,90 @@
+.all div{
+    height: 150px;
+    width: 150px;
+    border: 2px solid black;
+    padding:10px;
+    margin: 10px;
+    color: white;
+    display: inline-block;
+    
+
+}
+
+.red> div{
+    background-color: red;
+}
+
+.pink> div{
+    background-color: pink;
+}
+
+.blue> div{
+    background-color:blueviolet;
+}
+
+.black> div{
+    background-color:black;
+}
+/* ///////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+.heading{
+    list-style: none;
+    background-color: black;
+    text-align: center;
+    color: white;
+    display: flex;
+    padding: 0;
+}
+
+.heading li{
+    cursor: pointer;
+    flex-grow: 1;
+    padding: 10px 0;
+}
+.heading li.active{
+    background-color: brown;
+}
+.content .card-body {
+    display: none;
+    border: 2px solid black;
+}
+.content .card-body.active{
+    display: block;
+}
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.accoheading{
+    background-color: black;
+    color: wheat;
+    position: relative;
+    cursor: pointer;
+    padding: 10px;
+    margin-bottom: 0;
+}
+
+
+.accocontent{
+    border: 2px solid black;
+    margin-top: 0;
+    margin-bottom: 15px;
+    padding: 10px;
+    display: none;
+    
+
+}
+.accoheading.active{
+    background-color: orange;
+}
+
+.accoheading.active + .accocontent{
+    display: block;
+}
+.accoheading::after{
+    content: "+";
+    position: absolute;
+    right: 5px;
+
+}
+.accoheading.active::after{
+    content:"-";
+    position: absolute;
+}
